@@ -28,6 +28,7 @@
       - name: docker-debian12-ansible
       - name: docker-debian11-ansible
       - name: docker-amazonlinux2023-ansible
+      - name: docker-fedora45-ansible
       - name: docker-fedora44-ansible
       - name: docker-fedora43-ansible
       - name: docker-fedora42-ansible
