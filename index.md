@@ -126,16 +126,13 @@ I use a [stale issue bot](https://www.jeffgeerling.com/blog/2020/enabling-stale-
 
 ## <a name="projects"></a>Ansible Projects
 
-| Name and Link | Test Status | Maintained? |
-| ------------- | ----------- | ----------- |
-| [Ansible Requirements Updater](https://github.com/geerlingguy/ansible-requirements-updater) | N/A | &#10003; |
-| [Mac Development Playbook](https://github.com/geerlingguy/mac-dev-playbook) | [![CI](https://github.com/geerlingguy/mac-dev-playbook/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/geerlingguy/mac-dev-playbook/actions/workflows/ci.yml) | &#10003; |
-| [Packer Boxes](https://github.com/geerlingguy/packer-boxes) | ![Validate Packer JSON files](https://github.com/geerlingguy/packer-boxes/workflows/Validate%20Packer%20JSON%20files/badge.svg) | &#10003; |
-| [Drupal VM](https://www.drupalvm.com) | N/A | &#10007; |
-| [Raspberry Pi Dramble](https://www.pidramble.com) | N/A | &#10007; |
-| [Drupal Pi](https://github.com/geerlingguy/drupal-pi) | [![CI](https://github.com/geerlingguy/drupal-pi/actions/workflows/CI.yml/badge.svg)](https://github.com/geerlingguy/drupal-pi/actions/workflows/CI.yml) | &#10007; |
-| [Pi Cluster](https://github.com/geerlingguy/pi-cluster) | [![CI](https://github.com/geerlingguy/pi-cluster/actions/workflows/ci.yml/badge.svg)](https://github.com/geerlingguy/pi-cluster/actions/workflows/ci.yml) | &#10003; |
-| [Ansible Vagrant Examples](https://github.com/geerlingguy/ansible-vagrant-examples) | N/A | &#33; |
+| Name and Link | Test Status |
+| ------------- | ----------- |
+| [Ansible Requirements Updater](https://github.com/geerlingguy/ansible-requirements-updater) | N/A |
+| [Mac Development Playbook](https://github.com/geerlingguy/mac-dev-playbook) | [![CI](https://github.com/geerlingguy/mac-dev-playbook/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/geerlingguy/mac-dev-playbook/actions/workflows/ci.yml) |
+| [Packer Boxes](https://github.com/geerlingguy/packer-boxes) | ![Validate Packer JSON files](https://github.com/geerlingguy/packer-boxes/workflows/Validate%20Packer%20JSON%20files/badge.svg) |
+| [Pi Cluster](https://github.com/geerlingguy/pi-cluster) | [![CI](https://github.com/geerlingguy/pi-cluster/actions/workflows/ci.yml/badge.svg)](https://github.com/geerlingguy/pi-cluster/actions/workflows/ci.yml) |
+| [Ansible Vagrant Examples](https://github.com/geerlingguy/ansible-vagrant-examples) | N/A |
 
 Also see [all my blog posts about Ansible](https://www.jeffgeerling.com/category/ansible) and [all my YouTube videos about Ansible](https://www.youtube.com/playlist?list=PL2_OBreMn7FplshFCWYlaN2uS8et9RjNG).
 
