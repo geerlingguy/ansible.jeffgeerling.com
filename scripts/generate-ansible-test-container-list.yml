@@ -9,7 +9,7 @@
         path: containers-table
         regexp: 'ANYTHING'
         line: >-
-          | [geerlingguy/{{ item.name }}](https://hub.docker.com/r/geerlingguy/{{ item.name }}/) | [![Build](https://github.com/geerlingguy/{{ item.name }}/actions/workflows/build.yml/badge.svg)](https://github.com/geerlingguy/{{ item.name }}/actions/workflows/build.yml) | &#10003; | [GitHub](https://github.com/geerlingguy/{{ item.name }}) |
+          | [geerlingguy/{{ item.name }}](https://hub.docker.com/r/geerlingguy/{{ item.name }}/) | [![Build](https://github.com/geerlingguy/{{ item.name }}/actions/workflows/build.yml/badge.svg)](https://github.com/geerlingguy/{{ item.name }}/actions/workflows/build.yml) | [GitHub](https://github.com/geerlingguy/{{ item.name }}) |
         create: yes
         insertafter: eof
       with_items: "{{ geerlingguy_test_containers }}"
@@ -26,12 +26,6 @@
       - name: docker-rockylinux8-ansible
       - name: docker-debian13-ansible
       - name: docker-debian12-ansible
-      - name: docker-debian11-ansible
       - name: docker-amazonlinux2023-ansible
       - name: docker-fedora45-ansible
       - name: docker-fedora44-ansible
-      - name: docker-fedora43-ansible
-      - name: docker-fedora42-ansible
-      - name: docker-fedora41-ansible
-      - name: docker-fedora40-ansible
-      - name: docker-fedora39-ansible
